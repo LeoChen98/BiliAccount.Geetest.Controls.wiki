@@ -19,12 +19,6 @@ UIDelay|int|指示加载完毕后多少毫秒显示验证（建议不低于1500�
 ---|----|--
 Vaildate_Success_Handler|void|验证成功委托
 
-## 私有方法
-方法名|返回类型|描述
----|----|--
-Browser_FrameLoadEnd|void|页面加载完成后回调
-Geetest_OnValidate_Success|void|验证成功后回调
-
 ## 构造函数
 #### 原型
 ```C#
@@ -62,16 +56,3 @@ public delegate void Vaildate_Success_Handler(string challenge, string key, stri
 challenge|string|challenge
 key|string|key
 validate|string|validate
-
-## 私有方法
-### Browser_FrameLoadEnd
-#### 原型
-```C#
-private void Browser_FrameLoadEnd(object sender, FrameLoadEndEventArgs e)
-```
-
-### Geetest_OnValidate_Success
-#### 原型
-```C#
-private void Geetest_OnValidate_Success(string challenge, string key, string validate)
-```
