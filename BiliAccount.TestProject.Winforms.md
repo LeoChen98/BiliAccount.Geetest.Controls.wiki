@@ -1,0 +1,1 @@
+**该项目是`BiliAccount.Geetest.Controls`类库的Winform测试工程，构建于`.net framework 4.8`**
