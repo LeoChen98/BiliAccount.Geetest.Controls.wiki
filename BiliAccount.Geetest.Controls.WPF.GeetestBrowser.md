@@ -6,6 +6,7 @@ StartVaildate|void|启动验证
 
 ## 公开事件
 事件名|委托类型|描述
+---|----|--
 OnVaildate_Success|[Vaildate_Success_Handler](#Vaildate_Success_Handler)|验证成功事件
 
 ## 公开属性
