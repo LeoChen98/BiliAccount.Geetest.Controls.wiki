@@ -12,6 +12,7 @@ public GeetestBrowserWindow(ref Account account)
 
 #### 参数
 参数名|类型|描述
+---|----|--
 `ref` account|[Account](/LeoChen98/BiliAccount/wiki/BiliAccount#Account)|账号实例
 
 ## 公开方法
@@ -23,6 +24,7 @@ public static DialogResult ShowValidateWindowDialog(string url, ref Account acco
 
 #### 参数
 参数名|类型|描述
+---|----|--
 url|string|验证url
 `ref` account|[Account](/LeoChen98/BiliAccount/wiki/BiliAccount#Account)|账号实例
 
@@ -38,6 +40,7 @@ public static DialogResult ShowValidateWindowDialog(ref Account account)
 
 #### 参数
 参数名|类型|描述
+---|----|--
 `ref` account|[Account](/LeoChen98/BiliAccount/wiki/BiliAccount#Account)|账号实例
 
 #### 返回值
